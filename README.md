@@ -23,12 +23,19 @@
 
 <img align="right" width="400" src="./about.svg" alt="about-me.ts code card" />
 
-- 🔭 **Software Engineer at Getwey's Ltd**, building cross-platform apps with **React Native, Expo & Next.js**
-- 📱 **3+ years** shipping iOS & Android apps with real-time features, native modules, deep linking and video streaming
-- ⚙️ Backend with **Node.js, Express.js, MongoDB & Firebase**
+- 💼 **Software Engineer at Getwey's Ltd**, building end-to-end products across web, backend and mobile
+
+- 🌐 Building fast, responsive web apps with **React.js, Next.js & TypeScript**
+
+- ⚙️ Designing **REST APIs** and backend services with **Node.js, Express.js, MongoDB & Firebase**
+
+- 📱 Shipping cross-platform apps to iOS & Android with **React Native & Expo**
+
+- 🚀 **3+ years** delivering features end-to-end: auth, real-time systems, payments and CI/CD
+
 - 🌱 Currently learning **NestJS, Cloud & DevOps, and AI / LLM integration**
+
 - 🎓 **BS Computer Science**, PAF-KIET (CGPA 3.55)
-- 💬 Ask me about **React Native, Expo, Firebase & Redux Toolkit**
 
 <br clear="right"/>
 
@@ -79,7 +86,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,redux,nodejs,express,mongodb,firebase,angular,flutter,git,github,githubactions,androidstudio,apple,figma,vscode&perline=10" />
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,mongodb,firebase,redux,html,css,git,github,githubactions,angular,flutter,androidstudio,apple,figma,vscode&perline=10" />
 </p>
 
 <details>
@@ -88,9 +95,9 @@
 
 | Area | Skills |
 |---|---|
-| 📱 **Mobile** | React Native, Expo, Expo Router, Ionic, Capacitor, Native Modules, iOS, Android |
 | 🌐 **Frontend** | React.js, Next.js, TypeScript, JavaScript, Redux Toolkit, RTK Query, Tamagui |
 | ⚙️ **Backend & Data** | Node.js, Express.js, REST APIs, MongoDB, Firebase, Firestore, Realtime Database |
+| 📱 **Mobile** | React Native, Expo, Expo Router, Ionic, Capacitor, Native Modules, iOS, Android |
 | 🔌 **Integrations** | Google Maps, Stripe, Agora, AppsFlyer, Deferred Deep Linking, Push Notifications, XMPP |
 | 🧰 **Tooling** | Git, GitHub, GitHub Actions, EAS Build |
 
