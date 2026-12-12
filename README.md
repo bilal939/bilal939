@@ -29,7 +29,6 @@
 - 🌱 Currently learning **NestJS, Cloud & DevOps, and AI / LLM integration**
 - 🎓 **BS Computer Science**, PAF-KIET (CGPA 3.55)
 - 💬 Ask me about **React Native, Expo, Firebase & Redux Toolkit**
-- 🌐 See my work at **[my portfolio](https://my-portfolio-apbw.vercel.app)**
 
 <br clear="right"/>
 
