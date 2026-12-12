@@ -35,8 +35,6 @@
 
 - 🌱 Currently learning **NestJS, Cloud & DevOps, and AI / LLM integration**
 
-- 🎓 **BS Computer Science**, PAF-KIET (CGPA 3.55)
-
 <br clear="right"/>
 
 ---
