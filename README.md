@@ -17,7 +17,7 @@
   <img src="https://komarev.com/ghpvc/?username=bilal939&label=Profile%20views&color=1f8ef1&style=for-the-badge" alt="Profile views" />
 </p>
 
----
+
 
 ## 👋 About Me
 
@@ -37,7 +37,7 @@
 
 <br clear="right"/>
 
----
+
 
 ## 📈 My Learning Curve
 
@@ -60,18 +60,9 @@
 
 </details>
 
-### 🌱 Currently Learning
 
-<p>
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-</p>
 
----
+
 
 ## 🏆 Certifications
 
@@ -79,7 +70,7 @@
   <img src="./certifications.svg" width="100%" alt="Certificates: Flutter & Dart (Udemy), Ionic with Angular (Udemy)" />
 </p>
 
----
+
 
 ## 🛠 Tech Stack
 
@@ -87,21 +78,9 @@
   <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,mongodb,firebase,redux,html,css,git,github,githubactions,angular,flutter,androidstudio,apple,figma,vscode&perline=10" />
 </p>
 
-<details>
-<summary><b>📋 Click for the detailed breakdown</b></summary>
-<br/>
 
-| Area | Skills |
-|---|---|
-| 🌐 **Frontend** | React.js, Next.js, TypeScript, JavaScript, Redux Toolkit, RTK Query, Tamagui |
-| ⚙️ **Backend & Data** | Node.js, Express.js, REST APIs, MongoDB, Firebase, Firestore, Realtime Database |
-| 📱 **Mobile** | React Native, Expo, Expo Router, Ionic, Capacitor, Native Modules, iOS, Android |
-| 🔌 **Integrations** | Google Maps, Stripe, Agora, AppsFlyer, Deferred Deep Linking, Push Notifications, XMPP |
-| 🧰 **Tooling** | Git, GitHub, GitHub Actions, EAS Build |
 
-</details>
 
----
 
 ## 🚀 Featured Projects
 
@@ -140,7 +119,7 @@
   <a href="https://my-portfolio-apbw.vercel.app"><b>👉 More projects on my portfolio</b></a>
 </p>
 
----
+
 
 ## 📊 GitHub Stats
 
