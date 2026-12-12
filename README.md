@@ -21,28 +21,17 @@
 
 ## 👋 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<img align="right" width="400" src="./about.svg" alt="about-me.ts code card" />
 
 - 🔭 **Software Engineer at Getwey's Ltd**, building cross-platform apps with **React Native, Expo & Next.js**
-- 📱 **3+ years** shipping iOS & Android apps: real-time features, native modules, deep linking, video streaming
+- 📱 **3+ years** shipping iOS & Android apps with real-time features, native modules, deep linking and video streaming
 - ⚙️ Backend with **Node.js, Express.js, MongoDB & Firebase**
 - 🌱 Currently learning **NestJS, Cloud & DevOps, and AI / LLM integration**
 - 🎓 **BS Computer Science**, PAF-KIET (CGPA 3.55)
-- 💬 Ask me about **React Native, Expo, Firebase, Redux Toolkit**
-- ⚡ Fun fact: I've shipped apps for rafting tours, women's safety, and gig jobs!
+- 💬 Ask me about **React Native, Expo, Firebase & Redux Toolkit**
+- 🌐 See my work at **[my portfolio](https://my-portfolio-apbw.vercel.app)**
 
-</td>
-<td width="40%" valign="top" align="center">
-
-**📍 Karachi, Pakistan**<br/>
-**💼 Open to:** Full-time · Contract · Grad studies<br/><br/>
-<a href="https://my-portfolio-apbw.vercel.app"><b>➡️ See my work</b></a>
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
@@ -82,22 +71,9 @@
 
 ## 🏆 Certifications
 
-<table>
-<tr>
-<td align="center" width="50%">
-<img src="https://skillicons.dev/icons?i=flutter,dart" /><br/><br/>
-<b>Flutter & Dart</b><br/>
-Cross-Platform Mobile App Development<br/>
-<img src="https://img.shields.io/badge/Issued_by-Udemy-A435F0?style=flat&logo=udemy&logoColor=white" />
-</td>
-<td align="center" width="50%">
-<img src="https://skillicons.dev/icons?i=angular,ts" /><br/><br/>
-<b>Ionic with Angular</b><br/>
-Hybrid Mobile App Development<br/>
-<img src="https://img.shields.io/badge/Issued_by-Udemy-A435F0?style=flat&logo=udemy&logoColor=white" />
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="./certifications.svg" width="100%" alt="Certificates: Flutter & Dart (Udemy), Ionic with Angular (Udemy)" />
+</p>
 
 ---
 
